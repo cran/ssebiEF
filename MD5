@@ -1,0 +1,16 @@
+3c60bdcdc0675fed21690d2b5f4fd97f *DESCRIPTION
+3ed771a9f412e826bfd69bb53c0ec2d2 *NAMESPACE
+37ebbc9df601304aedfee8d105dfbdcb *NEWS.md
+98a1dd68fd805b3b52e33cacc846542a *R/calculate_EF.R
+6f0631cd1d85e1240af9c45ff569c94a *R/calculate_SSEBI.R
+706ddc30c27edd790845cf8d43a81d78 *R/zzz.R
+0712a63841ed9d3071320ab18eabbf59 *README.md
+6ff0e83e40fd6e817482b69b9a7c75c5 *inst/cran-comments.md
+ec5eb4027eb78f2aca87274255b9b0f4 *inst/extdata/TS_TA_reduced.tif
+c8975f74af442d3b5a7b584fe03b8b9e *inst/extdata/albedo_reduced.tif
+9bac1368fa09c6164fc66a8cc63b408e *man/calculate_EF.Rd
+8451be5e1007540080e33fd3d6529a52 *man/calculate_SSEBI.Rd
+eae5d905cebbac86407d7a73b81c2c5c *tests/testthat/ssebiEF_Ex.R
+6a502ceec9792a996ac696dca7946e58 *tests/testthat/test-calculate_EF.R
+e8dce88e55708f986b7d377e8693f397 *tests/testthat/test-calculate_SSEBI.R
+6523804ee7df3111e71f7888086a8e4f *tests/testthat/test_example_files.R
